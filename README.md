@@ -61,4 +61,4 @@ O projeto disponibiliza a consulta das condições meteorológicas atuais de uma
 
 ---
 
-Desenvolvido como projeto pessoal de desenvolvimento web.
+Desenvolvido como projeto pessoal de desenvolvimento web, para o meu aprendizado
